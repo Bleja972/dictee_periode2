@@ -25,4 +25,4 @@ $('menuButton').setAttribute('aria-controls','menuPanel');$('menuButton').setAtt
 function hideMenu(){$('menuPanel').hidden=true;$('menuButton').setAttribute('aria-expanded','false');$('menuButton').focus()}
 $('closeMenu').onclick=hideMenu;
 DATA.forEach((_,i)=>{let b=document.createElement('button');b.textContent='Dictée '+(i+1);b.onclick=()=>{$('dict').value=String(i);reset();hideMenu()};$('menuGrid').append(b)});
-</script></html>
+</script><script src="https://bleja972.github.io/assets/jeux-conseilles.js?v=1" data-recommendations='{"selector":"#result","match":null,"games":[{"title":"Les mots en images","url":"https://bleja972.github.io/dictee1/"},{"title":"Orthographe — Période 1","url":"https://bleja972.github.io/orthographe_periode1/"}],"questions":false}'></script></html>
